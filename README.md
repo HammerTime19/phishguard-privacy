@@ -1,4 +1,3 @@
-# phishguard-privacy
 # PhishGuard – Privacy Policy
 
 Last updated: March 2026
